@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lakshay Kumar Resume</title>
+<style>
+  @page { size: A4; margin: 9mm 11mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 9.1pt/1.32 Arial, Helvetica, sans-serif; color: #1f2328; }
+  a { color: inherit; text-decoration: none; }
+  h1 { font-size: 21pt; text-align: center; margin: 0; letter-spacing: .3px; }
+  .title { text-align: center; font-size: 10.5pt; color: #1d4ed8; font-weight: bold; margin: 1px 0 2px; }
+  .contact { text-align: center; font-size: 8.8pt; color: #374151; margin-bottom: 4px; }
+  h2 {
+    font-size: 10.5pt; text-transform: uppercase; letter-spacing: .5px;
+    border-bottom: 1.4px solid #1f2328; margin: 7px 0 3px; padding-bottom: 1px;
+  }
+  p { margin: 0; }
+  ul { margin: 2px 0 0; padding-left: 15px; }
+  li { margin: 0; }
+  .skills { width: 100%; border-collapse: collapse; }
+  .skills td { padding: 1px 0; vertical-align: top; }
+  .skills td:first-child { width: 112px; font-weight: bold; }
+  .row { display: flex; justify-content: space-between; gap: 12px; }
+  .row b { font-size: 9.8pt; }
+  .muted { color: #4b5563; font-style: italic; }
+  .block { margin-top: 5px; }
+  .tool b { font-weight: bold; }
+</style>
+</head>
+<body>
+
+<h1>Lakshay Kumar</h1>
+<p class="title">Senior Full Stack Developer · AI Assisted Development</p>
+<p class="contact">
+  +91 6392883417 · Nagpur, India · <a href="mailto:lakshaykumar908@gmail.com">lakshaykumar908@gmail.com</a> ·
+  <a href="https://www.linkedin.com/in/lakshay-kumar-454264194/">LinkedIn</a> ·
+  <a href="https://github.com/lakshaykumar-dev">GitHub</a> ·
+  <a href="https://lakshaykumar-dev.github.io/resume/">Portfolio</a>
+</p>
+
+<h2>Summary</h2>
+<p>Senior full stack developer with 3+ years of experience building healthcare web apps in Angular, .NET Core and SQL Server, across monolithic and microservices systems. I use AI coding agents every day with a clear process. I plan the work, write precise prompts and context files, then review every diff and run the tests myself. I also build small tools that help developer teams share data and bug reports faster.</p>
+
+<h2>Technical Skills</h2>
+<table class="skills">
+  <tr><td>Languages</td><td>C#, TypeScript, JavaScript, SQL, PowerShell, Python</td></tr>
+  <tr><td>Frameworks</td><td>Angular, ASP.NET Core, .NET Core, EF Core, Dapper, CQRS</td></tr>
+  <tr><td>AI</td><td>Claude Code, prompt engineering, AI coding agents, context and skill files, OpenAI API, RAG, embeddings, vector databases, FastAPI</td></tr>
+  <tr><td>Cloud and Tools</td><td>AWS (EC2, Lambda, S3, API Gateway, IAM, VPC, CloudWatch, Route 53), Azure, Docker, Git, Azure DevOps, Jira, Burp Suite</td></tr>
+  <tr><td>Data</td><td>Microsoft SQL Server, Redis, Firestore</td></tr>
+  <tr><td>Domain</td><td>Healthcare, Revenue Cycle Management (RCM), HL7, FHIR</td></tr>
+</table>
+
+<h2>Experience</h2>
+<div class="row"><b>Senior Full Stack Developer</b><b>Aug 2022 to Present</b></div>
+<p class="muted">SmartData Enterprises (I) Ltd., Nagpur. Promoted twice, now Senior Software Associate Level 2</p>
+<ul>
+  <li>Build REST APIs with .NET Core Web API in a microservices architecture, and Angular front ends for enterprise clients.</li>
+  <li>Tune SQL Server schemas and queries for faster data access across distributed services.</li>
+  <li>Containerize services with Docker and deploy on AWS with EC2, Lambda, S3, API Gateway and CloudWatch.</li>
+  <li>Use Claude Code daily for tests, scaffolding, debugging and documentation. I write the prompts, project instruction files and skills, and I review every change before it merges.</li>
+  <li>Run Agile ceremonies in Jira and mentor junior developers through code reviews and training.</li>
+  <li>Won the Best Engineer Microsoft Award, Nagpur branch, 2024.</li>
+</ul>
+
+<h2>Projects</h2>
+<div class="row"><b>Crystel Care CRM</b><span class="muted">Angular 20, .NET 8, EF Core, Dapper, SQL Server, Azure</span></div>
+<ul>
+  <li>Led a team of five as lead developer. Ran client calls, Jira tickets, PR reviews and release planning.</li>
+  <li>Used Claude Code with Opus 4.8, custom skill files and AI drafted product requirement documents to deliver features faster.</li>
+  <li>Built multitenant data isolation with custom request middleware, and screen and action level RBAC cached in Redis.</li>
+  <li>Integrated Microsoft Graph for document storage, Twilio for inbound SMS and Hangfire jobs for expiry reminders.</li>
+  <li>Integrated Xero for invoices, payroll and reconciliation. Automated NDIS invoicing with duplicate claim checks.</li>
+</ul>
+
+<div class="row block"><b>Anesthesia PMS</b><span class="muted">Angular 14, .NET Core 5, CQRS, EF Core, SQL Server, Firebase, AWS EC2</span></div>
+<ul>
+  <li>Led a team of four as lead developer. Ran client calls, Jira tickets, PR reviews and release planning.</li>
+  <li>Streamed live vitals from Neximatic devices through Firestore to an anesthesiologist iPad app.</li>
+  <li>Pulled patient data from the Health Gorilla EHR and used CQRS to separate read and write workflows.</li>
+  <li>Sent appointment reminders, critical alerts and chat messages through Firebase Cloud Messaging.</li>
+  <li>Blocked CSRF with the double submit cookie pattern and fixed IDOR issues with strict ownership checks.</li>
+</ul>
+
+<div class="row block"><b>Splynt Telehealth</b><span class="muted">Angular 8, ASP.NET Core 2.2, EF Core, Dapper, SQL Server, AWS EC2</span></div>
+<ul>
+  <li>Lead developer. Ran client calls, Jira tickets and release planning.</li>
+  <li>Added Twilio voice calls with live transcription and AI summaries from OpenAI.</li>
+  <li>Built RBAC for admins, doctors and patients, plus an Angular Material admin dashboard.</li>
+  <li>Built a billing module for remote therapy sessions and Firebase push notifications.</li>
+</ul>
+
+<h2>Developer Tools Built With AI</h2>
+<ul class="tool">
+  <li><b>SqlMarkdownRunner</b> (Blazor Server). Runs SQL on saved connections and copies the query and results as Markdown for Jira, Teams or an AI chat.</li>
+  <li><b>Device Preview</b> (Chrome extension). Shows any site as a laptop, tablet and phone at once, with one click device screenshots for bug reports.</li>
+  <li><b>ScreenshotHotkey</b> (Python). One key saves a screenshot to file and clipboard, another records the screen to MP4.</li>
+</ul>
+
+<h2>Education</h2>
+<div class="row"><span><b>Master of Computer Applications</b>, Babu Banarasi Das University, Lucknow. 85.77%</span><b>2020 to 2022</b></div>
+<div class="row"><span><b>Bachelor of Computer Applications</b>, Babu Banarasi Das University, Lucknow. 80.57%</span><b>2017 to 2020</b></div>
+
+</body>
+</html>

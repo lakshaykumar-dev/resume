@@ -11,7 +11,7 @@ This document explains the structure of the repository, how to update the resume
 | **`index.html`** | The public portfolio website hosted on GitHub Pages (`lakshaykumar-dev.github.io/resume`). Clean light theme, single HTML file. | ✅ Yes |
 | **`resume_v1.pdf`** | The compiled 1-page PDF downloaded by recruiters from the site. | ✅ Yes |
 | **`update_resume.ps1`** | Automation script to stage, commit, and push updates to GitHub. | ✅ Yes |
-| **`resume_v1.html`** | The source HTML used to generate the pixel-perfect 1-page PDF. Contains exact print stylesheets (`@page`, A4 sizing, line-height). | ℹ️ Local Source |
+| **`resume_v1.html`** | The source HTML used to generate the pixel-perfect 1-page PDF. Contains exact print stylesheets (`@page`, A4 sizing, line-height). | ✅ Yes |
 | **`resume_v1.tex`** | LaTeX source backup of the resume. | ℹ️ Local Source |
 | **`html_to_pdf.py`** | Python script converting `resume_v1.html` into `resume_v1.pdf` using headless Chromium (Edge/Chrome). | ℹ️ Utility |
 | **`tex_to_pdf.ps1`** | PowerShell script compiling `resume_v1.tex` to PDF via MiKTeX (requires installed TeX engines). | ℹ️ Utility |
