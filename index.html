@@ -93,6 +93,7 @@
   .when { font-size: 14px; color: var(--text-muted); white-space: nowrap; }
   .where { color: var(--text-soft); font-size: 15px; margin: 2px 0 10px; }
   .stack { font-size: 13px; color: var(--accent); margin: 4px 0 10px; }
+  .card p.body { margin-bottom: 10px; }
   ul.points { margin: 0; padding-left: 20px; color: var(--text-soft); }
   ul.points li { margin: 4px 0; }
   ul.points li::marker { color: #9ca3af; }
@@ -150,7 +151,7 @@
   <header class="hero">
     <p class="eyebrow">Senior Full Stack Developer</p>
     <h1>Lakshay Kumar</h1>
-    <p class="lead">I build web apps for healthcare companies with Angular, .NET Core and SQL Server. Over 3 years at smartData Enterprises I have shipped REST APIs and microservices, led teams of up to five and worked directly with clients. I code with AI every day. Claude Code writes the first draft, and I own the design, the review and the tests.</p>
+    <p class="lead">I build web apps for healthcare companies with Angular or React, .NET Core and SQL Server. Over 3 years at smartData Enterprises I have shipped REST APIs and microservices, led teams of up to five and worked directly with clients. I code with AI every day. Claude Code writes the first draft, and I own the design, the review and the tests.</p>
     <div class="actions">
       <a class="btn btn-primary" href="resume_v1.pdf" download>Download resume</a>
       <a class="btn btn-outline" href="resume_v1.pdf" target="_blank" rel="noopener">View PDF</a>
@@ -188,7 +189,7 @@
       <dt>Languages</dt>
       <dd><span class="tag">C#</span><span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">SQL</span><span class="tag">PowerShell</span><span class="tag">Python</span></dd>
       <dt>Frameworks</dt>
-      <dd><span class="tag">Angular</span><span class="tag">ASP.NET Core</span><span class="tag">.NET Core</span><span class="tag">EF Core</span><span class="tag">Dapper</span><span class="tag">CQRS</span></dd>
+      <dd><span class="tag">Angular</span><span class="tag">React</span><span class="tag">Tailwind</span><span class="tag">ASP.NET Core</span><span class="tag">.NET Core</span><span class="tag">EF Core</span><span class="tag">Dapper</span><span class="tag">CQRS</span></dd>
       <dt>Data</dt>
       <dd><span class="tag">Microsoft SQL Server</span><span class="tag">Redis</span><span class="tag">Firestore</span></dd>
       <dt>Cloud</dt>
@@ -244,6 +245,20 @@
 
   <section id="projects">
     <h2>Projects</h2>
+
+    <div class="card">
+      <div class="item-head"><h3>EligibilityOS</h3><span class="when">Current project</span></div>
+      <p class="stack">React 19 · TypeScript · Tailwind · .NET 9 · EF Core · Dapper · SQL Server · Stripe</p>
+      <p class="body">A multitenant SaaS platform that helps nursing homes manage Medicaid eligibility. Organizations, management companies, facilities, residents, cases and tasks, driven by state templates for Maryland and New York.</p>
+      <ul class="points">
+        <li>Lead developer for a team of four. I own the front end, the back end and the database design.</li>
+        <li>I talk to the client every day, demo each build, manage the Jira tickets and share every milestone release.</li>
+        <li>Designed the multitenant SQL Server schema for organizations, facilities, residents, cases, tasks and documents.</li>
+        <li>Building versioned state templates from a shared task library, so a state rule change reaches every organization automatically.</li>
+        <li>Built role permissions, two factor login, idle timeouts and a full audit history to protect patient data.</li>
+        <li>Wrote CLAUDE.md instruction files for the React and .NET repos so AI agents follow our architecture. I review every change.</li>
+      </ul>
+    </div>
 
     <div class="card">
       <h3>Crystel Care CRM</h3>

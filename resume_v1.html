@@ -40,12 +40,12 @@
 </p>
 
 <h2>Summary</h2>
-<p>Senior full stack developer with 3+ years of experience building healthcare web apps in Angular, .NET Core and SQL Server, across monolithic and microservices systems. I use AI coding agents every day with a clear process. I plan the work, write precise prompts and context files, then review every diff and run the tests myself. I also build small tools that help developer teams share data and bug reports faster.</p>
+<p>Senior full stack developer with 3+ years of experience building healthcare web apps in Angular or React, .NET Core and SQL Server, across monolithic and microservices systems. I use AI coding agents every day with a clear process. I plan the work, write precise prompts and context files, then review every diff and run the tests myself. I also build tools that help developer teams work faster.</p>
 
 <h2>Technical Skills</h2>
 <table class="skills">
   <tr><td>Languages</td><td>C#, TypeScript, JavaScript, SQL, PowerShell, Python</td></tr>
-  <tr><td>Frameworks</td><td>Angular, ASP.NET Core, .NET Core, EF Core, Dapper, CQRS</td></tr>
+  <tr><td>Frameworks</td><td>Angular, React, Tailwind, ASP.NET Core, .NET Core, EF Core, Dapper, CQRS</td></tr>
   <tr><td>AI</td><td>Claude Code, prompt engineering, AI coding agents, context and skill files, OpenAI API, RAG, embeddings, vector databases, FastAPI</td></tr>
   <tr><td>Cloud and Tools</td><td>AWS (EC2, Lambda, S3, API Gateway, IAM, VPC, CloudWatch, Route 53), Azure, Docker, Git, Azure DevOps, Jira, Burp Suite</td></tr>
   <tr><td>Data</td><td>Microsoft SQL Server, Redis, Firestore</td></tr>
@@ -57,20 +57,26 @@
 <p class="muted">SmartData Enterprises (I) Ltd., Nagpur. Promoted twice, now Senior Software Associate Level 2</p>
 <ul>
   <li>Build REST APIs with .NET Core Web API in a microservices architecture, and Angular front ends for enterprise clients.</li>
-  <li>Tune SQL Server schemas and queries for faster data access across distributed services.</li>
   <li>Containerize services with Docker and deploy on AWS with EC2, Lambda, S3, API Gateway and CloudWatch.</li>
-  <li>Use Claude Code daily for tests, scaffolding, debugging and documentation. I write the prompts, project instruction files and skills, and I review every change before it merges.</li>
+  <li>Use Claude Code daily with my own prompts, instruction files and skills. I review every change before it merges.</li>
   <li>Run Agile ceremonies in Jira and mentor junior developers through code reviews and training.</li>
   <li>Won the Best Engineer Microsoft Award, Nagpur branch, 2024.</li>
 </ul>
 
 <h2>Projects</h2>
-<div class="row"><b>Crystel Care CRM</b><span class="muted">Angular 20, .NET 8, EF Core, Dapper, SQL Server, Azure</span></div>
+<div class="row"><span><b>EligibilityOS</b> <span class="muted">(current)</span></span><span class="muted">React 19, TypeScript, Tailwind, .NET 9, EF Core, Dapper, SQL Server</span></div>
+<ul>
+  <li>Lead developer for a team of four on a multitenant SaaS platform that helps nursing homes manage Medicaid eligibility cases.</li>
+  <li>Own the front end, back end and database design. Talk to the client daily, demo each build, manage Jira and share every milestone release.</li>
+  <li>Designed the multitenant SQL Server schema and versioned state templates, so a state rule change reaches every organization automatically.</li>
+  <li>Built role permissions, two factor login and audit history. Wrote CLAUDE.md files so AI agents follow our architecture, and review every change.</li>
+</ul>
+
+<div class="row block"><b>Crystel Care CRM</b><span class="muted">Angular 20, .NET 8, EF Core, Dapper, SQL Server, Azure</span></div>
 <ul>
   <li>Led a team of five as lead developer. Ran client calls, Jira tickets, PR reviews and release planning.</li>
   <li>Used Claude Code with Opus 4.8, custom skill files and AI drafted product requirement documents to deliver features faster.</li>
   <li>Built multitenant data isolation with custom request middleware, and screen and action level RBAC cached in Redis.</li>
-  <li>Integrated Microsoft Graph for document storage, Twilio for inbound SMS and Hangfire jobs for expiry reminders.</li>
   <li>Integrated Xero for invoices, payroll and reconciliation. Automated NDIS invoicing with duplicate claim checks.</li>
 </ul>
 
@@ -79,7 +85,6 @@
   <li>Led a team of four as lead developer. Ran client calls, Jira tickets, PR reviews and release planning.</li>
   <li>Streamed live vitals from Neximatic devices through Firestore to an anesthesiologist iPad app.</li>
   <li>Pulled patient data from the Health Gorilla EHR and used CQRS to separate read and write workflows.</li>
-  <li>Sent appointment reminders, critical alerts and chat messages through Firebase Cloud Messaging.</li>
   <li>Blocked CSRF with the double submit cookie pattern and fixed IDOR issues with strict ownership checks.</li>
 </ul>
 
@@ -88,13 +93,12 @@
   <li>Lead developer. Ran client calls, Jira tickets and release planning.</li>
   <li>Added Twilio voice calls with live transcription and AI summaries from OpenAI.</li>
   <li>Built RBAC for admins, doctors and patients, plus an Angular Material admin dashboard.</li>
-  <li>Built a billing module for remote therapy sessions and Firebase push notifications.</li>
 </ul>
 
 <h2>Developer Tools Built With AI</h2>
 <ul class="tool">
-  <li><b>SqlMarkdownRunner</b> (Blazor Server). Runs SQL on saved connections and copies the query and results as Markdown for Jira, Teams or an AI chat.</li>
-  <li><b>Device Preview</b> (Chrome extension). Shows any site as a laptop, tablet and phone at once, with one click device screenshots for bug reports.</li>
+  <li><b>SqlMarkdownRunner</b> (Blazor Server). Copies SQL queries and results as Markdown for Jira, Teams or an AI chat.</li>
+  <li><b>Device Preview</b> (Chrome extension). Shows a site on laptop, tablet and phone at once, with one click bug screenshots.</li>
   <li><b>ScreenshotHotkey</b> (Python). One key saves a screenshot to file and clipboard, another records the screen to MP4.</li>
 </ul>
 
