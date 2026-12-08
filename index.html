@@ -104,6 +104,11 @@
   .card .where { margin-bottom: 0; }
   .card + .card { margin-top: 16px; }
 
+  .award { display: grid; grid-template-columns: 220px 1fr; gap: 28px; align-items: center; }
+  .award img { width: 220px; height: 220px; border-radius: 10px; border: 1px solid var(--line); object-fit: cover; }
+  .award .body { margin: 0; }
+  a.fact { color: inherit; }
+  a.fact:hover { text-decoration: none; background: var(--bg-soft); }
   .edu { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
   .edu .card + .card { margin-top: 0; }
   .score { font-weight: 600; color: var(--text); margin-top: 8px; }
@@ -121,6 +126,8 @@
     .skills { grid-template-columns: 1fr; gap: 6px; }
     .skills dd { margin-bottom: 12px; }
     .edu { grid-template-columns: 1fr; }
+    .award { grid-template-columns: 1fr; gap: 16px; }
+    .award img { width: 100%; height: auto; max-width: 320px; }
     .card { padding: 18px; }
   }
   @media print {
@@ -167,7 +174,7 @@
     <div class="facts">
       <div class="fact"><b>3+ years</b><span>Professional experience</span></div>
       <div class="fact"><b>2 promotions</b><span>At smartData since 2022</span></div>
-      <div class="fact"><b>Best Engineer</b><span>Microsoft award, 2024</span></div>
+      <a class="fact" href="#award"><b>Best Engineer</b><span>Microsoft award, 2024</span></a>
       <div class="fact"><b>AI daily</b><span>Claude Code on real projects</span></div>
     </div>
   </header>
@@ -253,6 +260,18 @@
         <li>Took part in sprint planning, standups, code reviews and retrospectives.</li>
         <li>Found and adopted tools that made our microservices more scalable, secure and easier to maintain.</li>
       </ul>
+    </div>
+  </section>
+
+  <section id="award">
+    <h2>Recognition</h2>
+    <div class="award">
+      <img src="best-engineer-award-2024.jpg" width="220" height="220" loading="lazy" alt="Best Engineer Microsoft award trophy from smartData Enterprises, Nagpur branch, 2024">
+      <div>
+        <h3>Best Engineer Microsoft, 2024</h3>
+        <p class="where">smartData Enterprises, Nagpur branch</p>
+        <p class="body">smartData gave me this award in its 25th year for my work on Microsoft technologies. That covers .NET Core APIs, Angular front ends and SQL Server, along with leading client projects and mentoring the team.</p>
+      </div>
     </div>
   </section>
 
