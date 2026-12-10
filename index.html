@@ -6,174 +6,168 @@
 <title>Lakshay Kumar · Senior Full Stack Developer</title>
 <meta name="description" content="Resume of Lakshay Kumar, a senior full stack developer in Nagpur who builds healthcare software with Angular, .NET Core, SQL Server and AWS.">
 <meta name="color-scheme" content="light">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
+  @font-face {
+    font-family: "Source Sans 3"; font-style: normal; font-weight: 400 700; font-display: swap;
+    src: url("fonts/source-sans-3-latin.woff2") format("woff2");
+  }
+  @font-face {
+    font-family: "Source Serif 4"; font-style: normal; font-weight: 600; font-display: swap;
+    src: url("fonts/source-serif-4-600-latin.woff2") format("woff2");
+  }
   :root {
     --bg: #ffffff;
-    --bg-soft: #f6f7f9;
+    --bg-soft: #f5f6f8;
     --text: #1f2328;
     --text-soft: #4b5563;
-    --text-muted: #6b7280;
+    --text-muted: #5f6672;
     --line: #e5e7eb;
     --accent: #1d4ed8;
-    --accent-soft: #eff4ff;
+    --accent-dark: #1e40af;
+    --accent-soft: #e8efff;
+    --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; accent-color: var(--accent); }
   body {
     margin: 0;
     background: var(--bg);
     color: var(--text);
-    font: 16px/1.6 "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font: 17px/1.6 "Source Sans 3", system-ui, "Segoe UI", sans-serif;
     -webkit-font-smoothing: antialiased;
   }
-  a { color: var(--accent); text-decoration: none; }
+  ::selection { background: var(--accent-soft); color: var(--text); }
+  a { color: var(--accent); text-decoration: none; text-underline-offset: 3px; }
   a:hover { text-decoration: underline; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  p, li { text-wrap: pretty; }
+  h1, h2, h3 { text-wrap: balance; }
   .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
 
   /* nav */
-  nav {
-    position: sticky; top: 0; z-index: 10;
-    background: rgba(255,255,255,.92);
-    backdrop-filter: saturate(180%) blur(8px);
-    border-bottom: 1px solid var(--line);
-  }
+  nav { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); }
   nav .wrap { display: flex; align-items: center; gap: 20px; height: 56px; }
-  nav .brand { font-weight: 700; color: var(--text); margin-right: auto; }
-  nav .links { display: flex; gap: 20px; font-size: 14px; }
+  nav .brand { font-family: var(--serif); font-weight: 600; font-size: 18px; color: var(--text); margin-right: auto; }
+  nav .brand:hover { text-decoration: none; }
+  nav .links { display: flex; gap: 20px; font-size: 15px; }
   nav .links a { color: var(--text-soft); }
-  nav .links a:hover { color: var(--text); text-decoration: none; }
+  nav .links a:hover { color: var(--text); }
+  nav .links a.active { color: var(--accent); }
 
   /* buttons */
   .btn {
     display: inline-block; padding: 9px 18px; border-radius: 8px;
-    font-size: 14px; font-weight: 600; border: 1px solid var(--accent);
+    font-size: 15px; font-weight: 600; border: 1px solid var(--accent);
+    transition: background-color .15s ease-out;
   }
+  .btn:hover { text-decoration: none; }
+  .btn:active { transform: translateY(1px); }
   .btn-primary { background: var(--accent); color: #fff; }
-  .btn-primary:hover { background: #1e40af; text-decoration: none; }
-  .btn-outline { color: var(--accent); background: #fff; }
-  .btn-outline:hover { background: var(--accent-soft); text-decoration: none; }
+  .btn-primary:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
+  .btn-outline { color: var(--accent); background: var(--bg); }
+  .btn-outline:hover { background: var(--accent-soft); }
 
   /* hero */
   header.hero { padding: 64px 0 40px; border-bottom: 1px solid var(--line); }
-  .eyebrow { color: var(--accent); font-weight: 600; font-size: 14px; letter-spacing: .02em; margin: 0 0 8px; }
-  h1 { font-size: 44px; line-height: 1.15; margin: 0 0 16px; letter-spacing: -.02em; }
-  .lead { font-size: 18px; color: var(--text-soft); max-width: 680px; margin: 0 0 24px; }
+  h1 { font-family: var(--serif); font-weight: 600; font-size: 48px; line-height: 1.1; margin: 0; letter-spacing: -.015em; }
+  .role { font-size: 20px; font-weight: 600; color: var(--text-soft); margin: 8px 0 20px; }
+  .lead { font-size: 18px; color: var(--text-soft); max-width: 66ch; margin: 0 0 24px; }
   .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
-  .contact { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 14px; color: var(--text-soft); margin: 0; padding: 0; list-style: none; }
+  .contact { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 15px; color: var(--text-soft); margin: 0; padding: 0; list-style: none; }
   .contact a { color: var(--text-soft); }
   .contact a:hover { color: var(--accent); }
-
-  .facts {
-    display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px;
-    background: var(--line); border: 1px solid var(--line); border-radius: 10px;
-    overflow: hidden; margin-top: 36px;
-  }
-  .fact { background: var(--bg); padding: 16px; }
-  .fact b { display: block; font-size: 22px; }
-  .fact span { font-size: 13px; color: var(--text-muted); }
+  .facts { list-style: none; margin: 28px 0 0; padding: 20px 0 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: 1fr 1fr; gap: 6px 32px; color: var(--text-soft); font-size: 16px; }
+  .facts b { color: var(--text); font-weight: 600; }
 
   /* sections */
-  section { padding: 48px 0; border-bottom: 1px solid var(--line); }
-  section { scroll-margin-top: 56px; }
-  h2 { font-size: 24px; line-height: 1.25; letter-spacing: -.01em; color: var(--text); margin: 0 0 20px; }
-  h2::before { content: ""; display: block; width: 32px; height: 3px; border-radius: 2px; background: var(--accent); margin-bottom: 12px; }
+  section { padding: 56px 0 48px; border-bottom: 1px solid var(--line); scroll-margin-top: 56px; }
+  h2 { font-family: var(--serif); font-weight: 600; font-size: 30px; line-height: 1.2; color: var(--text); margin: 0 0 20px; letter-spacing: -.01em; }
+  h3 { font-size: 20px; font-weight: 700; line-height: 1.3; margin: 0; }
 
   .skills { display: grid; grid-template-columns: 160px 1fr; gap: 14px 24px; margin: 0; }
-  .skills dt { font-weight: 600; font-size: 15px; padding-top: 3px; }
+  .skills dt { font-weight: 600; font-size: 16px; padding-top: 2px; }
   .skills dd { margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
-  .tag {
-    font-size: 13px; padding: 3px 10px; border-radius: 6px;
-    background: var(--bg-soft); border: 1px solid var(--line); color: var(--text-soft);
-  }
+  .tag { font-size: 14px; padding: 3px 10px; border-radius: 6px; background: var(--bg-soft); color: var(--text-soft); }
 
   .item + .item { margin-top: 36px; }
   .item-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
-  h3 { font-size: 19px; margin: 0; }
-  .when { font-size: 14px; color: var(--text-muted); white-space: nowrap; }
-  .where { color: var(--text-soft); font-size: 15px; margin: 2px 0 10px; }
-  .stack { font-size: 13px; color: var(--accent); margin: 4px 0 10px; }
-  .card p.body { margin-bottom: 10px; }
-  ul.points { margin: 0; padding-left: 20px; color: var(--text-soft); }
+  .when { font-size: 15px; color: var(--text-muted); white-space: nowrap; }
+  .where { color: var(--text-soft); font-size: 16px; margin: 2px 0 10px; max-width: 68ch; }
+  .stack { font-size: 14px; color: var(--accent); margin: 4px 0 10px; }
+  p.body { color: var(--text-soft); margin: 0 0 16px; max-width: 68ch; }
+  ul.points { margin: 0; padding-left: 20px; color: var(--text-soft); max-width: 70ch; }
   ul.points li { margin: 4px 0; }
   ul.points li::marker { color: #9ca3af; }
+  ul.points b { color: var(--text); font-weight: 600; }
   details.more { margin-top: 6px; }
-  details.more summary {
-    display: inline-block; cursor: pointer; list-style: none;
-    font-size: 14px; font-weight: 600; color: var(--accent); padding: 6px 0;
-  }
+  details.more summary { display: inline-block; cursor: pointer; list-style: none; font-size: 15px; font-weight: 600; color: var(--accent); padding: 6px 0; }
+  details.more summary:hover { text-decoration: underline; }
   details.more summary::-webkit-details-marker { display: none; }
   details.more[open] summary .show, details.more:not([open]) summary .hide { display: none; }
-  nav .links a.active { color: var(--accent); }
 
-  p.body { color: var(--text-soft); margin: 0 0 16px; max-width: 700px; }
-  ul.points b { color: var(--text); font-weight: 600; }
-  .card { border: 1px solid var(--line); border-radius: 10px; padding: 22px 24px; }
+  /* entries are divided by rules, not boxed */
+  .card { border-top: 1px solid var(--line); padding-top: 24px; }
+  .card + .card { margin-top: 28px; }
   .card .where { margin-bottom: 0; }
-  .card + .card { margin-top: 16px; }
+  .card p.body { margin-bottom: 10px; }
 
   .award { display: grid; grid-template-columns: 220px 1fr; gap: 28px; align-items: center; }
-  .award img { width: 220px; height: 220px; border-radius: 10px; border: 1px solid var(--line); object-fit: cover; }
+  .award img { width: 220px; height: 220px; border-radius: 10px; object-fit: cover; }
   .award .body { margin: 0; }
-  a.fact { color: inherit; }
-  a.fact:hover { text-decoration: none; background: var(--bg-soft); }
-  .edu { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  .edu .card + .card { margin-top: 0; }
-  .score { font-weight: 600; color: var(--text); margin-top: 8px; }
+  .score { font-weight: 600; color: var(--text); margin: 6px 0 0; }
 
-  footer { padding: 32px 0 48px; color: var(--text-muted); font-size: 14px; }
+  footer { padding: 32px 0 48px; color: var(--text-muted); font-size: 15px; }
   footer .links { display: flex; gap: 20px; margin-bottom: 8px; }
 
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .btn { transition: none; }
+  }
+
   @media (max-width: 720px) {
-    body { font-size: 15px; line-height: 1.55; }
-    section { padding: 32px 0; scroll-margin-top: 104px; }
-    h2 { font-size: 21px; margin-bottom: 16px; }
-    h3 { font-size: 17px; }
+    body { font-size: 16px; line-height: 1.55; }
+    section { padding: 40px 0 32px; scroll-margin-top: 104px; }
+    h2 { font-size: 25px; margin-bottom: 16px; }
+    h3 { font-size: 18px; }
 
     nav .wrap { flex-wrap: wrap; height: auto; gap: 0 12px; padding-top: 8px; }
     nav .brand { line-height: 40px; }
-    nav .btn { padding: 7px 12px; font-size: 13px; }
+    nav .btn { padding: 7px 12px; font-size: 14px; }
     nav .links {
       display: flex; order: 3; gap: 4px; width: calc(100% + 32px);
       margin: 4px -16px 0; padding: 0 12px 8px; overflow-x: auto; scrollbar-width: none;
     }
     nav .links::-webkit-scrollbar { display: none; }
-    nav .links a { flex: none; padding: 6px 12px; border-radius: 999px; font-size: 13.5px; background: var(--bg-soft); }
+    nav .links a { flex: none; padding: 6px 12px; border-radius: 999px; font-size: 14.5px; background: var(--bg-soft); }
     nav .links a.active { background: var(--accent-soft); }
 
-    header.hero { padding: 28px 0 32px; }
-    .eyebrow { font-size: 13px; margin-bottom: 4px; }
-    h1 { font-size: 32px; margin-bottom: 12px; }
-    .lead { font-size: 15.5px; margin-bottom: 20px; }
+    header.hero { padding: 32px 0; }
+    h1 { font-size: 36px; }
+    .role { font-size: 17px; margin: 6px 0 16px; }
+    .lead { font-size: 16.5px; margin-bottom: 20px; }
     .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 20px; }
     .actions .btn { text-align: center; padding: 11px 8px; }
     .contact { gap: 8px; }
-    .contact li { font-size: 13.5px; }
+    .contact li { font-size: 14.5px; }
     .contact li:first-child { width: 100%; color: var(--text-muted); }
-    .contact a { display: inline-block; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg-soft); color: var(--text); }
-    .facts { grid-template-columns: 1fr 1fr; margin-top: 24px; }
-    .fact { padding: 12px 14px; }
-    .fact b { font-size: 16px; }
-    .fact span { font-size: 12.5px; line-height: 1.35; display: block; margin-top: 2px; }
+    .contact a { display: inline-block; padding: 6px 12px; border-radius: 999px; background: var(--bg-soft); color: var(--text); }
+    .facts { grid-template-columns: 1fr; margin-top: 24px; padding-top: 16px; font-size: 15.5px; }
 
     .skills { grid-template-columns: 1fr; gap: 6px; }
-    .skills dt { font-size: 14px; }
+    .skills dt { font-size: 15px; }
     .skills dd { margin-bottom: 12px; }
-    .tag { font-size: 12.5px; }
+    .tag { font-size: 13.5px; }
 
     .item + .item { margin-top: 28px; }
     .item-head { flex-direction: column; gap: 2px; }
-    .when { font-size: 13px; }
-    .where { font-size: 14px; }
-    .stack { font-size: 12.5px; line-height: 1.5; }
+    .when { font-size: 14px; }
+    .where { font-size: 15px; }
+    .stack { font-size: 13.5px; line-height: 1.5; }
     ul.points { padding-left: 18px; }
     ul.points li { margin: 6px 0; }
 
-    .card { padding: 16px; border-radius: 12px; }
-    .card + .card { margin-top: 12px; }
-    .edu { grid-template-columns: 1fr; gap: 12px; }
+    .card { padding-top: 20px; }
+    .card + .card { margin-top: 24px; }
     .award { grid-template-columns: 1fr; gap: 16px; }
     .award img { width: 100%; height: auto; max-width: 320px; }
     footer { padding: 24px 0 40px; }
@@ -206,8 +200,8 @@
 <main class="wrap" id="top">
 
   <header class="hero">
-    <p class="eyebrow">Senior Full Stack Developer</p>
     <h1>Lakshay Kumar</h1>
+    <p class="role">Senior Full Stack Developer</p>
     <p class="lead">I build web apps for healthcare companies with Angular or React, .NET Core and SQL Server. Over 3 years at smartData Enterprises I have shipped REST APIs and microservices, led teams of up to five and worked directly with clients. I code with AI every day. Claude Code writes the first draft, and I review it, test it and make the design choices.</p>
     <div class="actions">
       <a class="btn btn-primary" href="resume_v1.pdf" download>Download resume</a>
@@ -220,12 +214,12 @@
       <li><a href="https://www.linkedin.com/in/lakshay-kumar-454264194/" target="_blank" rel="noopener">LinkedIn</a></li>
       <li><a href="https://github.com/lakshaykumar-dev" target="_blank" rel="noopener">GitHub</a></li>
     </ul>
-    <div class="facts">
-      <div class="fact"><b>3+ years</b><span>Professional experience</span></div>
-      <div class="fact"><b>2 promotions</b><span>At smartData since 2022</span></div>
-      <a class="fact" href="#award"><b>Best Engineer</b><span>Microsoft award, 2024</span></a>
-      <div class="fact"><b>AI daily</b><span>Claude Code on real projects</span></div>
-    </div>
+    <ul class="facts">
+      <li><b>3+ years</b> of professional experience</li>
+      <li><b>2 promotions</b> at smartData since 2022</li>
+      <li><a href="#award"><b>Best Engineer</b></a>, Microsoft award 2024</li>
+      <li><b>Claude Code</b> every day on real projects</li>
+    </ul>
   </header>
 
   <section id="value">
@@ -437,7 +431,7 @@
 
   <section id="education">
     <h2>Education</h2>
-    <div class="edu">
+    <div>
       <div class="card">
         <div class="item-head"><h3>Master of Computer Applications</h3><span class="when">2020 to 2022</span></div>
         <p class="where">Babu Banarasi Das University, Lucknow</p>
@@ -467,13 +461,14 @@
 <script>
   // highlight the menu link for the section on screen, and keep it visible in the phone menu
   const bar = document.querySelector('nav .links');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
   const links = [...bar.querySelectorAll('a')];
   const observer = new IntersectionObserver(entries => {
     entries.forEach(e => {
       if (!e.isIntersecting) return;
       links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
       const a = bar.querySelector('a.active');
-      if (a) bar.scrollTo({ left: a.offsetLeft - 16, behavior: 'smooth' });
+      if (a) bar.scrollTo({ left: a.offsetLeft - 16, behavior: calm.matches ? 'auto' : 'smooth' });
     });
   }, { rootMargin: '-35% 0px -60% 0px' });
   links.forEach(a => { const el = document.querySelector(a.getAttribute('href')); if (el) observer.observe(el); });
